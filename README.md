@@ -1,39 +1,42 @@
-# Tamaki Sano - A student
+# 佐野 環（Tamaki Sano）
 
-## Skills
-I love object-oriented programming
-- Java 3 years
-- Python 2 years
-- C/C++ 2 year
-- SQL 1 year
-- TypeScript a half year
-- C# a few month
-- Dart a few month
+早稲田大学 政治経済学部 経済学科 1年。AIの社会実装に取り組むエンジニアを目指しています。
+個人開発と、ITサークル WINC での開発・運営に取り組んでいます。
 
-## My portfolio
-### [Learning mentor](https://github.com/winc1980/learning-mentor) - A mentoring prompt package provides technological explanation, review and trouble-shooting without generating codes
-- Solo project
-- Lang: Japanese, Python, TypeScript
-- Can work on: Claude, Codex and other coding agents
+## 使える技術
+Javaを中心に、オブジェクト指向でのプログラミングが好きです。
 
-### [WincBOT](https://github.com/winc1980/winc-bot) - A discord BOT enables club members to respond to the messages on LINE and Instagram
-- Solo project
-- Lang: TypeScript 
-- Framework, API: Hono, Discord.js, LINE API, Instagram API, Notion API 
-- Server: Render
+| 言語 | 経験 |
+|---|---|
+| Java | 3年 |
+| Python | 2年 |
+| C / C++ | 2年 |
+| SQL | 1年 |
+| TypeScript | 半年 |
+| C# | 数か月 |
+| Dart | 数か月 |
 
-### [GeoVisula](https://geovisula-frontend.onrender.com/) - A map web app with editable line markers representing relationships between countries
-- Solo project
-- Lang: HTML/CSS/JavaScript, Python, SQL
-- Framework, API: React, FastAPI, Mapbox, PostgreSQL 
-- Server: Render, Supabase
+## 開発したもの
 
-### [Wasedule](https://github.com/Aozora-Studio/wasedule) - A timetable mobile app for the students of waseda university
-- Team project (20+ contribution)
-- Lang: Dart
-- Framework, API: Flutter, Riverpod, sqflite etc...
-- Server: Firebase, Supabase (no backend server)
-<!---
-stama72/stama72 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+### [Learning mentor](https://github.com/winc1980/learning-mentor)
+コードを書かずに、技術の解説・コードレビュー・トラブルシューティングで学習を支援するメンター用のプロンプト集です。Claude や Codex などのコーディングエージェントで使えます。
+- 個人開発
+- 使用技術: Python, TypeScript（プロンプトは日本語）
+
+### [WincBOT](https://github.com/winc1980/winc-bot)
+サークルのメンバーが、LINE や Instagram に届いたメッセージへ Discord から返信できる Discord BOT です。サークル内の実際の課題解決に使われています。
+- 個人開発
+- 使用技術: TypeScript, Hono, Discord.js, LINE API, Instagram API, Notion API
+- 稼働環境: Render
+
+### [GeoVisula](https://geovisula-frontend.onrender.com/)
+国と国の関係を、編集できる線のマーカーで表現する地図 Web アプリです。
+- 個人開発
+- 使用技術: HTML/CSS/JavaScript, React, Python, FastAPI, Mapbox, PostgreSQL
+- 稼働環境: Render, Supabase
+
+### [Wasedule（わせジュール）](https://github.com/Aozora-Studio/wasedule)
+早稲田大学の学生向けの時間割モバイルアプリです。
+- チーム開発（20件以上のコントリビュート）
+- 使用技術: Dart, Flutter, Riverpod, sqflite など
+- バックエンド: Firebase, Supabase（独自のバックエンドサーバーなし）
