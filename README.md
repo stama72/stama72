@@ -2,7 +2,7 @@
 
 早稲田大学 政治経済学部 経済学科の1年生です。  
 
-業務と技術の両方が分かるエンジニアを目指しています。  
+技術と業務の両方が分かるエンジニアを目指しています。  
 
 現在は[早稲田情報技研・WINC](https://github.com/winc1980)を中心に活動し、web/モバイル開発に取り組んでいます。
 
@@ -47,9 +47,6 @@
   TypeScript / Python / SQL / Dart / C#  
   React / Hono / FastAPI / Flutter
   
-- 学習経験あり
-
-	C・C++
 - コーディングエージェント
 
   Claude code / Antigravity / Orca
