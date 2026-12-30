@@ -1,7 +1,9 @@
 # 佐野 環（Tamaki Sano）
 
-早稲田大学 政治経済学部 経済学科の1年生です。
-業務と技術の両方が分かるエンジニアを目指しています。
+早稲田大学 政治経済学部 経済学科の1年生です。  
+
+業務と技術の両方が分かるエンジニアを目指しています。  
+
 現在は[早稲田情報技研・WINC](https://github.com/winc1980)を中心に活動し、web/モバイル開発に取り組んでいます。
 
 ## プロジェクト
@@ -36,18 +38,22 @@
 - 一人で開発 / React, FastAPI, PostgreSQL, Mapbox / Render, Supabase
 
 ## スキル
-- メイン言語 / 技術的バックグラウンド
-  Java
-- 個人開発で使用経験あり
-  TypeScript / Python / SQL / Dart / C#
+- メイン言語 / バックグラウンド
+
+  Java 
+  
+- 個人開発で使用
+
+  TypeScript / Python / SQL / Dart / C#  
   React / Hono / FastAPI / Flutter
+  
 - 学習経験あり
+
 	C・C++
 - コーディングエージェント
-  Claude code / Antigravity
-  Orca
 
-## 資格
+  Claude code / Antigravity / Orca
+
 - 基本情報技術者
 
 ## 趣味 / その他
